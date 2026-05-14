@@ -12,7 +12,7 @@ export async function POST(request: NextRequest) {
   }
 
   // ============================================================
-  //  TODO  —  AIzaSyCTz7_qIBW1KS-IgkQexC67K_6xddyofVk
+  //  Gemini API Implementation
   // ============================================================
   const apiKey = process.env.GEMINI_API_KEY;
 
