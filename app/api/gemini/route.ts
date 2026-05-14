@@ -12,7 +12,7 @@ export async function POST(request: NextRequest) {
   }
 
   // ============================================================
-  //  TODO  —  여기에 Gemini API 호출 코드를 작성하세요
+  //  TODO  —  AIzaSyCTz7_qIBW1KS-IgkQexC67K_6xddyofVk
   // ============================================================
   const apiKey = process.env.GEMINI_API_KEY;
 
